@@ -19,8 +19,8 @@ jobs:
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.x"
-      - uses: astral-sh/setup-uv@v10.3.3
-      - uses: j178/prek-action@v3.1.1
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: j178/prek-action@v3.1.2
       - run: uv pip compile pyproject.toml --output-file requirements.txt
       - run: uvx safety check --file requirements.txt
 
